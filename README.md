@@ -7,3 +7,11 @@ The analyses comes from cell-hashing of pooled tissues (draining lymp-node or tu
 ## Link to the paper:
 
 ## Link to the GEO data submission:
+
+## The repository has been divided into-
+
+1. sc-RNAseq analyses with Scanpy- from preprocessing, quality control to clustering
+2. Differential expression analyses and gene set scoring on neuroblastoma-specific CD8 T-cells
+3. Pseudobulk enrichment analyses
+4. PAGA graph abstraction and pseudo-time inference
+5. Cell fate probabilities analyses using Palantir
